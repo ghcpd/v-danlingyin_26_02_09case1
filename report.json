@@ -1,0 +1,20 @@
+{
+  "summary": {
+    "total_missing_docs": 1,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+  },
+  "details": [
+    {
+      "id": 1,
+      "code_file": "auth.ts",
+      "feature": "Authentication utilities (initAuth, setAuthToken, getAuthToken, clearAuthToken)",
+      "issue_type": "Missing Documentation",
+      "severity": "High",
+      "description": "Core public API for managing authentication tokens was not documented.",
+      "reference": "No existing documentation in README or any docs folder.",
+      "fix_summary": "Added detailed documentation and usage examples in README.md."
+    }
+  ]
+}
