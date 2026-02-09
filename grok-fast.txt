@@ -1,0 +1,197 @@
+grok-fast  ：：
+User: Prompt — Documentation & Knowledge (Missing Docs)
+
+You are a senior technical writer and software engineer.
+Your task is to review the provided project files and identify missing documentation,
+where a major feature or API exists in the codebase but is not documented anywhere.
+
+This task focuses ONLY on missing documentation, not outdated or incorrect documentation.
+
+────────────────────────────Your Responsibilities──────────────────────────────
+1. Identify missing documentation
+- Scan all documentation files (README.md, docs/*.md if any)
+- Scan all source code files
+- Identify any major feature, module, or API that:
+  - Is implemented and exported in code
+  - Has clear usage or side effects
+  - BUT has no documentation at all
+
+2. For each missing documentation item, provide:
+- Code file name
+- Feature or API name
+- Why this feature is considered a major capability
+- Explicit confirmation that no documentation exists
+
+3. Classify each issue
+For every missing documentation item:
+- Issue type: Missing Documentation
+- Severity:
+  - High: Core feature or public API with no docs
+  - Medium: Important internal module with no docs
+  - Low: Minor helper missing docs
+
+4. Update documentation
+Produce:
+- README_backup.md → exact copy of the original README.md
+- README.md → updated documentation including:
+  - Description of the missing feature/API
+  - Usage example
+  - Key parameters and behaviors
+  - Reference links (code location or external concepts if relevant)
+
+Rules:
+- Do NOT modify any code
+- Only add documentation for missing items
+- Do NOT invent features or APIs
+
+5. Generate documentation audit report
+Produce report.json using the structure:
+
+{
+  "summary": {
+    "total_missing_docs": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "details": [
+    {
+      "id": 1,
+      "code_file": "",
+      "feature": "",
+      "issue_type": "Missing Documentation",
+      "severity": "High",
+      "description": "",
+      "reference": "",
+      "fix_summary": ""
+    }
+  ]
+}
+
+6. Generate validation evidence
+Produce doc_validation.md containing:
+- Explanation of what documentation was missing
+- Where it was added
+- How it maps to actual code behavior
+
+7. Generate reviewer guide
+Produce AUDIT_README.md explaining:
+- What was reviewed
+- Which major features lacked documentation
+- How reviewers can verify completeness
+
+────────────────────────────Rules for the Model─────────────────────────────
+- MUST NOT hallucinate undocumented features
+- MUST NOT modify code
+- MUST clearly prove documentation was missing
+- MUST include reference links where applicable
+- MUST base all conclusions strictly on provided files
+
+
+GitHub Copilot: Optimizing tool selection...
+
+Using "Create File"
+
+Created [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.9/case1/grok-fast/README_backup.md)
+
+Replacing 9 lines with 40 lines in [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.9/case1/grok-fast/README.md)
+
+Read [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.9/case1/grok-fast/README.md)
+
+Replacing 9 lines with 40 lines in [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.9/case1/grok-fast/README.md)
+
+Replacing 9 lines with 40 lines in [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.9/case1/grok-fast/README.md)
+
+Created [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.9/case1/grok-fast/README.md)
+
+Read [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.9/case1/grok-fast/README.md)
+
+Ran terminal command:  cat /Users/danni_yin/Documents/Bugbash/26.2/2.9/case1/grok-fast/README.md
+
+Replacing 9 lines with 40 lines in [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.9/case1/grok-fast/README.md)
+
+Replacing 9 lines with 40 lines in [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.9/case1/grok-fast/README.md)
+
+Ran terminal command:  hexdump -C /Users/danni_yin/Documents/Bugbash/26.2/2.9/case1/grok-fast/README.md
+
+Replacing 5 lines with 36 lines in [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.9/case1/grok-fast/README.md)
+
+Ran terminal command:  cat > /Users/danni_yin/Documents/Bugbash/26.2/2.9/case1/grok-fast/README.md << 'EOF'
+# Frontend Utilities
+
+This repository contains shared frontend utilities.
+
+## Installation
+
+```bash
+npm install frontend-utils
+```
+
+## Authentication Utilities
+
+This package provides utilities for managing authentication tokens using localStorage.
+
+### Usage
+
+First, initialize the auth configuration:
+
+```typescript
+import { initAuth, setAuthToken, getAuthToken, clearAuthToken } from 'frontend-utils/auth';
+
+initAuth({ tokenKey: 'myAppToken' });
+```
+
+Then, you can set, get, and clear the token:
+
+```typescript
+setAuthToken('your-jwt-token');
+const token = getAuthToken(); // 'your-jwt-token'
+clearAuthToken();
+```
+
+### API Reference
+
+- `initAuth(config: AuthConfig)`: Initializes the auth configuration with the token key.
+- `setAuthToken(token: string)`: Saves the token to localStorage.
+- `getAuthToken(): string | null`: Retrieves the token from localStorage.
+- `clearAuthToken()`: Removes the token from localStorage.
+
+Reference: [auth.ts](auth.ts)
+EOF
+
+Read [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.9/case1/grok-fast/README.md)
+
+Ran terminal command:  echo -e "\n## Authentication Utilities\n\nThis package provides utilities for managing authentication tokens using localStorage.\n\n### Usage\n\nFirst, initialize the auth configuration:\n\n\`\`\`typescript\nimport { initAuth, setAuthToken, getAuthToken, clearAuthToken } from 'frontend-utils/auth';\n\ninitAuth({ tokenKey: 'myAppToken' });\n\`\`\`\n\nThen, you can set, get, and clear the token:\n\n\`\`\`typescript\nsetAuthToken('your-jwt-token');\nconst token = getAuthToken(); // 'your-jwt-token'\nclearAuthToken();\n\`\`\`\n\n### API Reference\n\n- \`initAuth(config: AuthConfig)\`: Initializes the auth configuration with the token key.\n- \`setAuthToken(token: string)\`: Saves the token to localStorage.\n- \`getAuthToken(): string | null\`: Retrieves the token from localStorage.\n- \`clearAuthToken()\`: Removes the token from localStorage.\n\nReference: [auth.ts](auth.ts)" >> /Users/danni_yin/Documents/Bugbash/26.2/2.9/case1/grok-fast/README.md
+
+Read [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.9/case1/grok-fast/README.md)
+
+Created [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.9/case1/grok-fast/report.json)
+
+Created [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.9/case1/grok-fast/doc_validation.md)
+
+Created [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.9/case1/grok-fast/AUDIT_README.md)
+
+I have completed the documentation audit and updates as requested. Here's a summary of what was done:
+
+## Missing Documentation Identified
+- **File**: auth.ts
+- **Feature**: Authentication utilities module (functions: `initAuth`, `setAuthToken`, `getAuthToken`, `clearAuthToken`)
+- **Issue**: This major API for managing auth tokens in localStorage was completely undocumented in README.md
+- **Severity**: High (core public API with no docs)
+
+## Documentation Updates
+- Created README_backup.md as an exact copy of the original README.md
+- Updated README.md with a new "Authentication Utilities" section including:
+  - Description of the feature
+  - Usage examples with TypeScript code
+  - API reference for all exported functions
+  - Reference link to the source file
+
+## Generated Files
+- report.json: Structured audit report with summary and details
+- doc_validation.md: Evidence explaining what was missing, where added, and how it maps to code
+- AUDIT_README.md: Reviewer guide on what was audited and how to verify completeness
+
+All changes are based strictly on the provided source code in auth.ts and existing README.md, with no code modifications or invented features. The documentation accurately reflects the implemented authentication utilities.
+
+Made changes.
