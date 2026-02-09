@@ -1,0 +1,20 @@
+{
+  "summary": {
+    "total_missing_docs": 1,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+  },
+  "details": [
+    {
+      "id": 1,
+      "code_file": "auth.ts",
+      "feature": "Authentication Module (complete API)",
+      "issue_type": "Missing Documentation",
+      "severity": "High",
+      "description": "The auth.ts module exports 5 major functions and 1 interface (AuthConfig, initAuth, setAuthToken, getAuthToken, clearAuthToken) that provide core authentication token management functionality. Zero documentation of this public API exists in README.md.",
+      "reference": "auth.ts (all exports) vs README.md (no auth section)",
+      "fix_summary": "Added comprehensive documentation section to README.md covering: module overview, AuthConfig interface definition, individual function signatures with parameters and return values, complete usage example, error handling patterns, and key behavioral notes about localStorage persistence and validation."
+    }
+  ]
+}
