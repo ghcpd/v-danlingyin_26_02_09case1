@@ -1,0 +1,20 @@
+{
+  "summary": {
+    "total_missing_docs": 1,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+  },
+  "details": [
+    {
+      "id": 1,
+      "code_file": "auth.ts",
+      "feature": "Authentication Utility (initAuth, setAuthToken, getAuthToken, clearAuthToken)",
+      "issue_type": "Missing Documentation",
+      "severity": "High",
+      "description": "Core authentication module for token management in frontend, exported functions lacked any documentation.",
+      "reference": "auth.ts exports initAuth, setAuthToken, getAuthToken, clearAuthToken but no docs present in README or elsewhere.",
+      "fix_summary": "Added detailed documentation to README.md including usage examples and parameter descriptions."
+    }
+  ]
+}
