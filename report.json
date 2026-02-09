@@ -1,0 +1,20 @@
+{
+  "summary": {
+    "total_missing_docs": 1,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+  },
+  "details": [
+    {
+      "id": 1,
+      "code_file": "auth.ts",
+      "feature": "Authentication utilities (initAuth, setAuthToken, getAuthToken, clearAuthToken)",
+      "issue_type": "Missing Documentation",
+      "severity": "High",
+      "description": "The auth.ts file contains a complete set of exported functions for managing authentication tokens in localStorage, including initialization, setting, getting, and clearing tokens. This is a major API for frontend authentication but has no documentation in README.md.",
+      "reference": "auth.ts",
+      "fix_summary": "Added a new section 'Authentication Utilities' to README.md with description, usage example, and API reference."
+    }
+  ]
+}
